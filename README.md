@@ -1,50 +1,44 @@
 # Supply Chain Analytics & Inventory Optimization
 
-## 📌 Project Overview
-This project delivers an end-to-end analytics and decision-support solution designed to optimize inventory levels across a multi-tiered supply chain network (Factories ➔ Regional Distribution Centers ➔ Local Retail Outlets). 
+## Overview
 
-By aggregating fragmented operational data and applying statistical inventory models, this solution eliminates visibility gaps across tracking streams, minimizes costly stockouts, and reduces capital locked up in excess warehouse dead stock.
+An end-to-end **Supply Chain Analytics and Inventory Optimization** solution developed to analyze **50K+ transactions and 150+ SKUs**, improve inventory visibility, monitor supply chain KPIs, and support data-driven operational decisions.
 
----
+## Business Problem
 
-## 🛠️ Tech Stack & Tools
-*   **Data Processing & Modeling:** Python (`pandas`, `numpy`, `scipy`)
-*   **Data Visualization & Analytics:** Tableau
-*   **Data Profiling & Validation:** Microsoft Excel
+The supply chain faced challenges in maintaining **optimal inventory levels, monitoring stockout risk, and evaluating supplier performance**. The project was designed to consolidate operational data and provide better visibility into inventory movement and supply chain performance.
 
----
+## Objectives
 
-## 📊 Core Business Metrics (KPIs)
-*   **On-Time Delivery (OTD) Rate:** Percentage of supplier shipments arriving on or before the promised deadline.
-*   **Safety Stock Levels:** Mathematically optimized buffer stock held to mitigate unexpected demand spikes or supplier delays.
-*   **Inventory Turnover Ratio:** The frequency at which inventory is sold and replaced over a given period.
-*   **Stockout Rate:** The percentage of time specific high-velocity items are out of stock, representing lost revenue.
+- Analyze inventory movement and supply chain performance.
+- Monitor key inventory and supplier KPIs.
+- Identify stockout risks and inventory planning opportunities.
+- Evaluate supplier performance and operational bottlenecks.
+- Generate actionable insights for process improvement.
 
----
+## Tools & Technologies
 
-## ⚙️ Implementation Steps
+- **MySQL** — Data querying, analysis, and KPI calculations
+- **MS Excel** — Data analysis, inventory classification, and reporting
+- **Power BI** — Interactive dashboards and operational performance visualization
 
-### 1. Data Aggregation & Cleaning (Python)
-*   Consolidated and structured separate, fragmented relational tables (`Products_Master`, `Inventory_Levels`, and `Supplier_Performance`).
-*   Handled missing values, formatted datetime logs, and engineered features tracking over 50,000+ transaction rows across 150+ unique SKUs.
+## Analytical Approach
 
-### 2. Inventory Stratification (ABC/XYZ Matrix)
-*   Classified product inventory based on revenue contribution (**ABC Analysis**) and demand predictability/volatility (**XYZ Analysis**).
-*   Isolated high-value, highly volatile items requiring strict monitoring.
+1. **Data Preparation** — Cleaned and structured supply chain and inventory data for analysis.
+2. **SQL Analysis** — Used MySQL queries to analyze transactions, inventory movement, and supplier performance.
+3. **Inventory Analysis** — Performed inventory classification and safety stock analysis to identify planning requirements.
+4. **KPI Analysis** — Evaluated inventory, stockout, delivery, and supplier performance indicators.
+5. **Dashboarding & Reporting** — Developed Power BI dashboards and Excel reports to improve operational visibility.
+6. **Recommendations** — Translated findings into actionable recommendations for inventory planning and process improvement.
 
-### 3. Statistical Safety Stock Modeling (SciPy)
-*   Calculated standard deviations for demand variations and supplier lead times.
-*   Applied standard statistical inventory formulas to establish dynamic, automated safety stock thresholds for each echelon (tier) of the network.
+## Key Outcomes
 
-### 4. Interactive Dashboarding (Tableau)
-*   Developed a comprehensive executive dashboard highlighting critical tracking streams.
-*   Built automated visual alerts for supplier delays, low stock thresholds, and capital reallocation opportunities.
+- Analyzed **50K+ transactions** across **150+ SKUs**.
+- Improved visibility into inventory movement and supply chain performance.
+- Identified stockout-risk and inventory planning opportunities.
+- Evaluated supplier performance to identify areas for operational improvement.
+- Supported data-driven inventory and supply chain decision-making.
 
----
+## Business Value
 
-## 📈 Business Impact & Actionable Insights
-*   **Solved Visibility Gaps:** Eliminated fragmented data issues that previously led to localized stock shortages while other echelons were choked with dead stock.
-*   **Capital Optimization:** Enabled supply chain managers to confidently lower safety stock buffers for predictable items, freeing up locked working capital.
-*   **Vendor Management:** Identified exact bottlenecks in vendor fulfillment, allowing procurement teams to renegotiate or drop low-performing supplier contracts based on historical OTD metrics.
-
----
+The solution helps supply chain teams **monitor KPIs, identify inventory risks, evaluate supplier performance, and improve operational planning and efficiency**.
