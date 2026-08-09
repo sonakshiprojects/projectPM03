@@ -1,4 +1,4 @@
-# Multi-Echelon Supply Chain Analytics & Inventory Optimization
+# Supply Chain Analytics & Inventory Optimization
 
 ## 📌 Project Overview
 This project delivers an end-to-end analytics and decision-support solution designed to optimize inventory levels across a multi-tiered supply chain network (Factories ➔ Regional Distribution Centers ➔ Local Retail Outlets). 
