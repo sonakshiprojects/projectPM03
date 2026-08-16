@@ -467,6 +467,17 @@ SELECT COUNT(*) AS stockout_count
 FROM vw_inventory
 WHERE stock_on_hand <= reorder_point;
 
+-- Safety Stock Analysis
+SELECT
+    product_id,
+    ROUND(
+        STDDEV(sales_quantity) * SQRT(AVG(shipping_days)),
+        2
+    ) AS safety_stock
+FROM vw_orders
+GROUP BY product_id
+ORDER BY safety_stock DESC;
+
 -- Which suppliers are causing delayed deliveries?
 SELECT
     s.supplier_name_clean,
