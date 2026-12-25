@@ -9,7 +9,7 @@ DESCRIBE inventory;
 DESCRIBE shipping;
 DESCRIBE warehouses;
 
--- Inspecting Date formats
+-- Inspecting Date Formats
 SELECT order_date
 FROM orders
 LIMIT 20;
