@@ -40,5 +40,4 @@ The supply chain faced challenges in maintaining **optimal inventory levels, mon
 - Supported data-driven inventory and supply chain decision-making.
 
 ## Business Value
-
 The solution helps supply chain teams **monitor KPIs, identify inventory risks, evaluate supplier performance, and improve operational planning and efficiency**.
